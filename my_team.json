@@ -1,0 +1,16 @@
+{
+  "_help": "הקבוצה שלך בפנטזי. שמות באנגלית כמו באתר היורוליג. coach_team = קוד הקבוצה של המאמן (רשימת קודים ב-README). אחרי כל חילוף מעדכנים כאן.",
+  "players": [
+    "Sasha Vezenkov",
+    "TJ Shorts",
+    "Andres Feliz",
+    "Aliou Diarra",
+    "Mfiondu Kabengele",
+    "Sebastian Herrera",
+    "Eleftherios Mantzoukas",
+    "Kenan Kamenjas"
+  ],
+  "coach_team": "OLY",
+  "captain": "TJ Shorts",
+  "vice_captain": "Sasha Vezenkov"
+}
