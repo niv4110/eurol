@@ -91,8 +91,49 @@ def teams_season():
 def opponents_season():
     return get(f"v3/competitions/E/statistics/teams/opponentsTraditional?{STAT_Q}")["teams"]
 
+LIVE_BOX = "https://live.euroleague.net/api/Boxscore"
+_LIVE_KEYS = {"Points": "points", "FieldGoalsMade2": "fieldGoalsMade2", "FieldGoalsAttempted2": "fieldGoalsAttempted2",
+              "FieldGoalsMade3": "fieldGoalsMade3", "FieldGoalsAttempted3": "fieldGoalsAttempted3",
+              "FreeThrowsMade": "freeThrowsMade", "FreeThrowsAttempted": "freeThrowsAttempted",
+              "TotalRebounds": "totalRebounds", "Assistances": "assistances", "Steals": "steals",
+              "Turnovers": "turnovers", "BlocksFavour": "blocksFavour", "FoulsCommited": "foulsCommited",
+              "FoulsReceived": "foulsReceived", "Valuation": "valuation"}
+
+
+def _secs(m):
+    try:
+        mm, ss = str(m).split(":")
+        return int(mm) * 60 + int(ss)
+    except Exception:
+        return 0
+
+
+def live_box(code):
+    """In-game box score (the v3 stats feed is only filled after the final buzzer), converted to the v3 shape."""
+    r = requests.get(LIVE_BOX, params={"gamecode": code, "seasoncode": SEASON}, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    d = r.json()
+    out = {}
+    for key, t in zip(("local", "road"), (d.get("Stats") or [])[:2]):
+        players = []
+        for p in t.get("PlayersStats", []):
+            st = {v: p.get(k) or 0 for k, v in _LIVE_KEYS.items()}
+            st["timePlayed"] = _secs(p.get("Minutes"))
+            players.append({"player": {"person": {"code": str(p.get("Player_ID", "")).strip().lstrip("P"), "name": p.get("Player", "")},
+                                       "positionName": ""}, "stats": st})
+        out[key] = {"players": players}
+    return out
+
+
 def box(code):
-    return get(f"v3/competitions/E/seasons/{SEASON}/games/{code}/stats")
+    b = get(f"v3/competitions/E/seasons/{SEASON}/games/{code}/stats")
+    has = any((b.get(s) or {}).get("players") for s in ("local", "road"))
+    if not has and not FIXTURES:
+        try:
+            return live_box(code)
+        except Exception as e:
+            print("live box failed:", code, e)
+    return b
 
 # ---------------------------------------------------------------- helpers
 
