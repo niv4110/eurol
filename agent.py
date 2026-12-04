@@ -653,6 +653,17 @@ def tg_post(method, payload):
         return None
 
 
+def stat_line(st):
+    """Full box-score line for one player, in Hebrew."""
+    g = lambda k: int(float(st.get(k) or 0))
+    sec = g("timePlayed")
+    fgm, fga = g("fieldGoalsMade2") + g("fieldGoalsMade3"), g("fieldGoalsAttempted2") + g("fieldGoalsAttempted3")
+    return (f"{sec // 60}:{sec % 60:02d} דק' · {g('points')} נק' (2: {g('fieldGoalsMade2')}/{g('fieldGoalsAttempted2')}, "
+            f"3: {g('fieldGoalsMade3')}/{g('fieldGoalsAttempted3')}, ע: {g('freeThrowsMade')}/{g('freeThrowsAttempted')}, "
+            f"שדה {fgm}/{fga}) · {g('totalRebounds')} ריב' · {g('assistances')} אס' · {g('steals')} חט' · "
+            f"{g('blocksFavour')} חס' · {g('turnovers')} איב' · {g('foulsCommited')} עב' · {g('foulsReceived')} סחט' · PIR {g('valuation')}")
+
+
 def board_text(todays, boxes, my, mine_fp, now):
     L = [f"🔴 <b>לייב יורוליג</b> · עודכן {now:%H:%M}", ""]
     for g in todays:
@@ -674,6 +685,8 @@ def board_text(todays, boxes, my, mine_fp, now):
             if v is not None:
                 total += v * mult
             L.append(f"{escape(n)}{' 👑' if n == cap else ''}: " + (f"<b>{v:.0f}</b>" + (f" (x2 = {v*2:.0f})" if mult == 2 else "") if v is not None else status))
+            if v is not None and status:
+                L.append(f"   <i>{status}</i>")
         L.append(f"סה\"כ הערב (בלי ספסל/מאמן): <b>{total:.0f}</b>")
     return "\n".join(L)
 
@@ -740,7 +753,7 @@ def live_loop(max_minutes=350, every=120):
                             c = pl["player"]["person"]["code"]
                             stt = pl.get("stats") or {}
                             if c in my_codes and stt.get("timePlayed"):
-                                mine_fp[my_codes[c]] = (scoring.fantasy_from_box(stt), "")
+                                mine_fp[my_codes[c]] = (scoring.fantasy_from_box(stt), stat_line(stt))
             # key moments
             for g in todays:
                 k = g["code"]
