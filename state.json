@@ -1,6 +1,120 @@
 {
- "preview_sent": 0,
+ "preview_sent": 16,
  "summary_sent": 15,
  "live": {},
- "picks": {}
+ "picks": {
+  "16": {
+   "list": [
+    {
+     "code": "003469",
+     "name": "Sasha Vezenkov",
+     "proj": 26.5,
+     "mine": true
+    },
+    {
+     "code": "012608",
+     "name": "TJ Shorts",
+     "proj": 29.0,
+     "mine": true
+    },
+    {
+     "code": "011247",
+     "name": "Andres Feliz",
+     "proj": 22.4,
+     "mine": true
+    },
+    {
+     "code": "014108",
+     "name": "Aliou Diarra",
+     "proj": 36.4,
+     "mine": true
+    },
+    {
+     "code": "012796",
+     "name": "Mfiondu Kabengele",
+     "proj": 36.0,
+     "mine": true
+    },
+    {
+     "code": "012611",
+     "name": "Sebastian Herrera",
+     "proj": 12.7,
+     "mine": true
+    },
+    {
+     "code": "008325",
+     "name": "Kenan Kamenjas",
+     "proj": 0.0,
+     "mine": true
+    },
+    {
+     "code": "000898",
+     "name": "Jonas Valanciunas",
+     "proj": 36.7,
+     "mine": false
+    },
+    {
+     "code": "009846",
+     "name": "Elijah Bryant",
+     "proj": 34.2,
+     "mine": false
+    },
+    {
+     "code": "007027",
+     "name": "Theo Maledon",
+     "proj": 30.4,
+     "mine": false
+    },
+    {
+     "code": "013369",
+     "name": "Carlik Jones",
+     "proj": 28.8,
+     "mine": false
+    },
+    {
+     "code": "012878",
+     "name": "Moses Wright",
+     "proj": 28.3,
+     "mine": false
+    },
+    {
+     "code": "012640",
+     "name": "Nadir Hifi",
+     "proj": 27.8,
+     "mine": false
+    },
+    {
+     "code": "012788",
+     "name": "Dan Oturu",
+     "proj": 27.1,
+     "mine": false
+    },
+    {
+     "code": "008192",
+     "name": "Azuolas Tubelis",
+     "proj": 26.6,
+     "mine": false
+    },
+    {
+     "code": "005791",
+     "name": "Walter Tavares",
+     "proj": 25.9,
+     "mine": false
+    },
+    {
+     "code": "011286",
+     "name": "Dwayne Bacon",
+     "proj": 25.0,
+     "mine": false
+    },
+    {
+     "code": "011284",
+     "name": "Kenneth Faried",
+     "proj": 24.2,
+     "mine": false
+    }
+   ],
+   "captain": "014108"
+  }
+ }
 }
