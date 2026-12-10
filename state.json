@@ -6,21 +6,9 @@
   "16": {
    "list": [
     {
-     "code": "003469",
-     "name": "Sasha Vezenkov",
-     "proj": 26.5,
-     "mine": true
-    },
-    {
-     "code": "012608",
-     "name": "TJ Shorts",
-     "proj": 29.0,
-     "mine": true
-    },
-    {
-     "code": "011247",
-     "name": "Andres Feliz",
-     "proj": 22.4,
+     "code": "012796",
+     "name": "Mfiondu Kabengele",
+     "proj": 36.0,
      "mine": true
     },
     {
@@ -30,9 +18,27 @@
      "mine": true
     },
     {
-     "code": "012796",
-     "name": "Mfiondu Kabengele",
-     "proj": 36.0,
+     "code": "003469",
+     "name": "Sasha Vezenkov",
+     "proj": 26.5,
+     "mine": true
+    },
+    {
+     "code": "008192",
+     "name": "Azuolas Tubelis",
+     "proj": 26.6,
+     "mine": true
+    },
+    {
+     "code": "012608",
+     "name": "TJ Shorts",
+     "proj": 29.0,
+     "mine": true
+    },
+    {
+     "code": "014107",
+     "name": "Stefan Joksimovic",
+     "proj": 9.7,
      "mine": true
     },
     {
@@ -87,12 +93,6 @@
      "code": "012788",
      "name": "Dan Oturu",
      "proj": 27.1,
-     "mine": false
-    },
-    {
-     "code": "008192",
-     "name": "Azuolas Tubelis",
-     "proj": 26.6,
      "mine": false
     },
     {
