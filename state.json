@@ -1,5 +1,5 @@
 {
- "preview_sent": 16,
+ "preview_sent": 17,
  "summary_sent": 16,
  "live": {},
  "picks": {
@@ -111,6 +111,119 @@
      "code": "011284",
      "name": "Kenneth Faried",
      "proj": 24.2,
+     "mine": false
+    }
+   ],
+   "captain": "014108"
+  },
+  "17": {
+   "list": [
+    {
+     "code": "012796",
+     "name": "Mfiondu Kabengele",
+     "proj": 32.4,
+     "mine": true
+    },
+    {
+     "code": "014108",
+     "name": "Aliou Diarra",
+     "proj": 39.4,
+     "mine": true
+    },
+    {
+     "code": "003469",
+     "name": "Sasha Vezenkov",
+     "proj": 32.4,
+     "mine": true
+    },
+    {
+     "code": "008192",
+     "name": "Azuolas Tubelis",
+     "proj": 26.2,
+     "mine": true
+    },
+    {
+     "code": "012608",
+     "name": "TJ Shorts",
+     "proj": 28.0,
+     "mine": true
+    },
+    {
+     "code": "014107",
+     "name": "Stefan Joksimovic",
+     "proj": 9.5,
+     "mine": true
+    },
+    {
+     "code": "012611",
+     "name": "Sebastian Herrera",
+     "proj": 11.4,
+     "mine": true
+    },
+    {
+     "code": "008325",
+     "name": "Kenan Kamenjas",
+     "proj": 0.0,
+     "mine": true
+    },
+    {
+     "code": "000898",
+     "name": "Jonas Valanciunas",
+     "proj": 33.5,
+     "mine": false
+    },
+    {
+     "code": "007027",
+     "name": "Theo Maledon",
+     "proj": 32.8,
+     "mine": false
+    },
+    {
+     "code": "005791",
+     "name": "Walter Tavares",
+     "proj": 30.4,
+     "mine": false
+    },
+    {
+     "code": "012878",
+     "name": "Moses Wright",
+     "proj": 27.8,
+     "mine": false
+    },
+    {
+     "code": "013369",
+     "name": "Carlik Jones",
+     "proj": 27.5,
+     "mine": false
+    },
+    {
+     "code": "003842",
+     "name": "Mathias Lessort",
+     "proj": 26.6,
+     "mine": false
+    },
+    {
+     "code": "009846",
+     "name": "Elijah Bryant",
+     "proj": 25.4,
+     "mine": false
+    },
+    {
+     "code": "012640",
+     "name": "Nadir Hifi",
+     "proj": 25.0,
+     "mine": false
+    },
+    {
+     "code": "011284",
+     "name": "Kenneth Faried",
+     "proj": 24.4,
+     "mine": false
+    },
+    {
+     "code": "011247",
+     "name": "Andres Feliz",
+     "proj": 23.8,
      "mine": false
     }
    ],
