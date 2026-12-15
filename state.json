@@ -131,9 +131,9 @@
      "mine": true
     },
     {
-     "code": "003469",
-     "name": "Sasha Vezenkov",
-     "proj": 32.4,
+     "code": "013380",
+     "name": "Evan Fournier",
+     "proj": 21.2,
      "mine": true
     },
     {
@@ -143,9 +143,9 @@
      "mine": true
     },
     {
-     "code": "012608",
-     "name": "TJ Shorts",
-     "proj": 28.0,
+     "code": "013369",
+     "name": "Carlik Jones",
+     "proj": 27.5,
      "mine": true
     },
     {
@@ -179,21 +179,27 @@
      "mine": false
     },
     {
+     "code": "003469",
+     "name": "Sasha Vezenkov",
+     "proj": 32.4,
+     "mine": false
+    },
+    {
      "code": "005791",
      "name": "Walter Tavares",
      "proj": 30.4,
      "mine": false
     },
     {
-     "code": "012878",
-     "name": "Moses Wright",
-     "proj": 27.8,
+     "code": "012608",
+     "name": "TJ Shorts",
+     "proj": 28.0,
      "mine": false
     },
     {
-     "code": "013369",
-     "name": "Carlik Jones",
-     "proj": 27.5,
+     "code": "012878",
+     "name": "Moses Wright",
+     "proj": 27.8,
      "mine": false
     },
     {
