@@ -2,15 +2,15 @@
   "_help": "הקבוצה שלך בפנטזי. שמות באנגלית כמו באתר היורוליג. coach_team = קוד הקבוצה של המאמן (רשימת קודים ב-README). אחרי כל חילוף מעדכנים כאן.",
   "players": [
     "Mfiondu Kabengele",
-    "Aliou Diarra",
+    "Elijah Bryant",
+    "Theo Maledon",
     "Evan Fournier",
-    "Azuolas Tubelis",
-    "Carlik Jones",
+    "Aliou Diarra",
     "Kenan Kamenjas",
     "Stefan Joksimovic",
     "Sebastian Herrera"
   ],
-  "coach_team": "VIR",
+  "coach_team": "DUB",
   "captain": "Mfiondu Kabengele",
-  "vice_captain": "Carlik Jones"
+  "vice_captain": "Aliou Diarra"
 }
