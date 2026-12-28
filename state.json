@@ -1,5 +1,5 @@
 {
- "preview_sent": 19,
+ "preview_sent": 20,
  "summary_sent": 19,
  "live": {},
  "picks": {
@@ -474,6 +474,125 @@
      "code": "010568",
      "name": "Chris Jones",
      "proj": 24.6,
+     "mine": false
+    }
+   ],
+   "captain": "014108"
+  },
+  "20": {
+   "list": [
+    {
+     "code": "010568",
+     "name": "Chris Jones",
+     "proj": 25.8,
+     "mine": true
+    },
+    {
+     "code": "014108",
+     "name": "Aliou Diarra",
+     "proj": 32.8,
+     "mine": true
+    },
+    {
+     "code": "007027",
+     "name": "Theo Maledon",
+     "proj": 28.3,
+     "mine": true
+    },
+    {
+     "code": "012878",
+     "name": "Moses Wright",
+     "proj": 28.1,
+     "mine": true
+    },
+    {
+     "code": "013380",
+     "name": "Evan Fournier",
+     "proj": 22.5,
+     "mine": true
+    },
+    {
+     "code": "014107",
+     "name": "Stefan Joksimovic",
+     "proj": 9.0,
+     "mine": true
+    },
+    {
+     "code": "012611",
+     "name": "Sebastian Herrera",
+     "proj": 11.3,
+     "mine": true
+    },
+    {
+     "code": "008325",
+     "name": "Kenan Kamenjas",
+     "proj": 0.0,
+     "mine": true
+    },
+    {
+     "code": "003469",
+     "name": "Sasha Vezenkov",
+     "proj": 33.4,
+     "mine": false
+    },
+    {
+     "code": "013369",
+     "name": "Carlik Jones",
+     "proj": 31.4,
+     "mine": false
+    },
+    {
+     "code": "009846",
+     "name": "Elijah Bryant",
+     "proj": 31.3,
+     "mine": false
+    },
+    {
+     "code": "000898",
+     "name": "Jonas Valanciunas",
+     "proj": 30.3,
+     "mine": false
+    },
+    {
+     "code": "012796",
+     "name": "Mfiondu Kabengele",
+     "proj": 30.2,
+     "mine": false
+    },
+    {
+     "code": "012608",
+     "name": "TJ Shorts",
+     "proj": 27.6,
+     "mine": false
+    },
+    {
+     "code": "012788",
+     "name": "Dan Oturu",
+     "proj": 27.5,
+     "mine": false
+    },
+    {
+     "code": "012640",
+     "name": "Nadir Hifi",
+     "proj": 25.8,
+     "mine": false
+    },
+    {
+     "code": "012201",
+     "name": "Chima Moneke",
+     "proj": 25.0,
+     "mine": false
+    },
+    {
+     "code": "003112",
+     "name": "Dario Saric",
+     "proj": 24.6,
+     "mine": false
+    },
+    {
+     "code": "005791",
+     "name": "Walter Tavares",
+     "proj": 24.5,
      "mine": false
     }
    ],
